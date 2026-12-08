@@ -12,7 +12,7 @@
 
 Задача Г: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/)
 
-Бриф: ССЫЛКА_БРИФ_УРОК6
+Бриф: (https://b24-ri9m2f.bitrix24.ru/doc/NvT2R12HBbAHOPyimJ5p/edit)
 
 Канбан: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/) (вкладка «Канбан» в задачах проекта)
 
