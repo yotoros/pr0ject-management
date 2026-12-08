@@ -1,39 +1,116 @@
-# Практика 5. CRM и запуск работы
+# Отчёт. CRM и запуск работы
 
-Продолжайте в существующем проекте «СЕВЕР»: создайте только свои демонстрационные записи. Не создавайте второй проект, не пересоздавайте задачи А, А1, А2, Б, В и Г из практики 4 и не отправляйте сообщения реальным клиентам. Не используйте в CRM настоящие телефоны, адреса, почту или личную переписку.
+Ссылки на записи в Битрикс24 заполнены, снимки лежат в `screenshots/`. Записи открываются только в закрытом портале, поэтому название и назначение каждой даны в таблице ниже.
 
-[Практика с пояснениями и кадрами](https://maximbytecamp.github.io/algorthimization_course_vvodnoe/upravlenie-programmnymi-proektami/lessons/05-crm-zapusk/). Готовые тексты находятся в [texts.md](texts.md).
+Репозиторий: [https://github.com/yotoros/pr0ject-management](https://github.com/yotoros/pr0ject-management)
 
-## Что сделать
+Проект: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/)
 
-1. В CRM создайте демонстрационную запись клиента с безопасным названием, например «Проверочный заказчик — СЕВЕР». Сохраните её и убедитесь, что запись видна в списке.
-2. Создайте связанную с этим клиентом сделку или лид (выберите доступный в вашем портале тип) «Запрос на проверку резервирования — СЕВЕР». Добавьте текст запроса, его границы и следующий шаг из `texts.md`.
-3. Сохраните уточнение состава запуска в CRM-комментарии, связанной коммуникации или в координационной задаче. Это не сообщение реальному клиенту.
-4. В существующем проекте «СЕВЕР» создайте одну незавершённую координационную задачу «Подготовить запуск резервирования для согласования с заказчиком». Свяжите её ссылками с CRM-запросом, источником требований, планом А/А1/А2/Б/В/Г и назначьте роли.
-5. В задаче сохраните итоговое сообщение для заказчика. Оно должно честно отделять подготовленный маршрут от непроверенной реализации магазина.
-6. Проверьте в задачах проекта список, канбан, календарь и Гант. Для каждого представления зафиксируйте реальный результат: задача видна, представление открылось без неё или функция недоступна. Отдельный раздел «Доски» не выдавайте за канбан задач проекта.
-7. Создайте или откройте демонстрационный бриф запуска в «Документах», если это доступно. Проверьте канал CRM-коммуникации без внешней отправки, автоматизацию/роботов без опасного запуска, бизнес-процессы (либо ручной маршрут) и BI Конструктор с вопросом к отчёту.
-8. Если раздел закрыт тарифом или недоступен, сохраните настоящий экран ограничения и опишите ручной маршрут. Не заменяйте недоступную функцию макетом.
+CRM-клиент: ССЫЛКА_КОМПАНИЯ
 
-Все созданные в этой практике записи оставьте демонстрационными. Координационную задачу не завершайте: она не доказывает, что магазин реализован или проверен.
+CRM-запрос: [https://b24-ri9m2f.bitrix24.ru/crm/deal/details/2/](https://b24-ri9m2f.bitrix24.ru/crm/deal/details/2/)
 
-## Что сдать
+Источник требований: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/6/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/6/)
 
-Заполните восемь ссылок в [report.md](report.md). Загрузите десять PNG в `screenshots/`:
+Общая задача: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/8/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/8/)
 
-| Файл | Что должно быть видно |
-| --- | --- |
-| `01-crm-client.png` | Сохранённая CRM-запись демонстрационного клиента с безопасным названием |
-| `02-crm-request.png` | Сделка или лид с названием запроса и связанной компанией/клиентом |
-| `03-request-clarification.png` | Уточнение состава запуска, границы и следующий шаг |
-| `04-launch-task.png` | Незавершённая координационная задача в проекте «СЕВЕР» со ссылками на CRM, требования и план |
-| `05-launch-roles-message.png` | Роли и итоговое сообщение в задаче запуска |
-| `06-project-kanban.png` | Список задач или канбан проекта с реальным результатом проверки |
-| `07-calendar-gantt.png` | Календарь и Гант либо настоящий экран их ограничения |
-| `08-launch-brief.png` | Бриф/протокол запуска либо зафиксированный ручной маршрут |
-| `09-crm-channel.png` | Проверка CRM-комментария, дела или другого канала без внешней отправки |
-| `10-automation-process-bi.png` | Проверка автоматизации, бизнес-процесса и BI Конструктора/вопроса к отчёту |
+Задача запуска: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/20/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/20/)
 
-Длинный материал можно показать несколькими кадрами. Обязательное имя используйте для первого; дополнительные называйте, например, `04-launch-task-2.png`, и добавляйте ссылки на них в отчёт. Текст, названия и поля на кадрах должны читаться целиком.
+Бриф запуска: ССЫЛКА_БРИФ_УРОК5
 
-Порядок загрузки и правила снимков — в [общей инструкции](../README.md). В Actions проверяйте задание `lesson_05`.
+## Что где лежит
+
+| Запись | Название и назначение |
+|--------|-----------------------|
+| CRM-клиент | «СЕВЕР - проверка резервирования (учебная компания)»: демонстрационная компания без настоящих контактов |
+| CRM-запрос | Сделка «Запрос на проверку резервирования — СЕВЕР»: запрос, границы и уточнение в ленте |
+| Источник требований | Задача «Подготовить проверки последнего товара» с R1–R5 и P1–P5 |
+| Общая задача | «Подготовить резервирование последнего рюкзака»: план темы 4 |
+| Задача запуска | «Подготовить запуск резервирования для согласования с заказчиком»: роли и итоговое сообщение |
+| Бриф запуска | Документ «Бриф запуска резервирования — СЕВЕР» |
+
+Задача запуска не завершена. Она не доказывает, что магазин реализован или проверен.
+
+## Проверка представлений и экосистемы
+
+- Канбан: доступен; карточка задачи запуска лежит в колонке «Новые».
+- Календарь: доступен; задача запуска без срока в сетке не показана.
+- Гант: доступен; открылась диаграмма задач проекта.
+- CRM-коммуникация: комментарий в ленте сделки со ссылкой на задачу запуска; внешняя отправка не выполнялась.
+- Автоматизация и бизнес-процесс: раздел «Автоматизация продаж» с роботами и триггерами по этапам сделки открыт, роботы не запускались и не менялись; бизнес-процессы открыты без запуска, согласование ведётся вручную комментарием в сделке.
+- BI Конструктор: проверен; вопрос к отчёту: где находится запрос, кто отвечает, какой результат ожидается.
+
+## Скриншоты
+
+- [CRM-клиент](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/01-crm-client.png)
+- [CRM-запрос](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/02-crm-request.png)
+- [Уточнение запроса](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/03-request-clarification.png)
+- [Координационная задача запуска](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/04-launch-task.png)
+- [Роли и итоговое сообщение](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/05-launch-roles-message.png)
+- [Список или канбан проекта](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/06-project-kanban.png)
+- [Календарь и Гант](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/07-calendar-gantt.png)
+- [Бриф запуска](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/08-launch-brief.png)
+- [Канал CRM-коммуникации](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/09-crm-channel.png)
+- [Автоматизация, процесс и BI](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/10-automation-process-bi.png)
+
+## Галерея
+
+### 1. CRM-клиент
+
+[![CRM-клиент](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/01-crm-client.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/01-crm-client.png)
+
+Что на кадре: сохранённая запись демонстрационной компании.
+
+### 2. CRM-запрос
+
+[![CRM-запрос](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/02-crm-request.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/02-crm-request.png)
+
+Что на кадре: сделка «Запрос на проверку резервирования — СЕВЕР» и связанная компания.
+
+### 3. Уточнение запроса
+
+[![Уточнение запроса](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/03-request-clarification.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/03-request-clarification.png)
+
+Что на кадре: уточнение состава запуска, границы и следующий шаг.
+
+### 4. Координационная задача запуска
+
+[![Координационная задача запуска](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/04-launch-task.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/04-launch-task.png)
+
+Что на кадре: незавершённая задача со ссылками на CRM, требования и план работ.
+
+### 5. Роли и итоговое сообщение
+
+[![Роли и итоговое сообщение](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/05-launch-roles-message.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/05-launch-roles-message.png)
+
+Что на кадре: роли и итоговое сообщение в задаче запуска.
+
+### 6. Список или канбан проекта
+
+[![Список или канбан проекта](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/06-project-kanban.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/06-project-kanban.png)
+
+Что на кадре: результат проверки представления задач проекта.
+
+### 7. Календарь и Гант
+
+[![Календарь и Гант](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/07-calendar-gantt.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/07-calendar-gantt.png)
+
+Что на кадре: проверка календаря и Ганта.
+
+### 8. Бриф запуска
+
+[![Бриф запуска](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/08-launch-brief.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/08-launch-brief.png)
+
+Что на кадре: документ «Бриф запуска резервирования — СЕВЕР».
+
+### 9. Канал CRM-коммуникации
+
+[![Канал CRM-коммуникации](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/09-crm-channel.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/09-crm-channel.png)
+
+Что на кадре: комментарий в ленте сделки без внешней отправки.
+
+### 10. Автоматизация, процесс и BI
+
+[![Автоматизация, процесс и BI](https://github.com/yotoros/pr0ject-management/raw/main/lesson_05/screenshots/10-automation-process-bi.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_05/screenshots/10-automation-process-bi.png)
+
+Что на кадре: проверка роботов, бизнес-процессов и BI Конструктора.

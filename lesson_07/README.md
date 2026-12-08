@@ -1,36 +1,102 @@
-# Практика 7. Автоматизация, контроль и маршрут согласования
+# Отчёт. Автоматизация, контроль и маршрут согласования
 
-Продолжайте проект «СЕВЕР». Используйте существующие R1–R5, P1–P5, задачу В, бриф из практики 6 и задачу Г «Выполнить сквозную проверку резервирования». Не создавайте второй проект, не пересоздавайте А, А1, А2, Б, В и Г и не завершайте задачу Г ради кадра.
+Ссылки на записи в Битрикс24 заполнены, снимки лежат в `screenshots/`. Записи открываются только в закрытом портале, поэтому название и назначение каждой даны в таблице ниже.
 
-[Практика с пояснениями и кадрами](https://maximbytecamp.github.io/algorthimization_course_vvodnoe/upravlenie-programmnymi-proektami/lessons/07-avtomatizaciya-kontrol/). Готовые тексты находятся в [texts.md](texts.md).
+Репозиторий: [https://github.com/yotoros/pr0ject-management](https://github.com/yotoros/pr0ject-management)
 
-## Что сделать
+Проект: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/)
 
-1. Откройте задачу Г, бриф и источник R3/P3. Укажите роли исполнителя, проверяющего, координатора, руководителя и заказчика.
-2. Сохраните маршрут: «готово к работе → в работе → на проверке → доработка → к согласованию → принято». Для каждого перехода укажите ответственного, условие и доказательство.
-3. Опишите три правила: передача на проверку, возврат с замечанием и контроль задержки. Для каждого правила запишите событие, действие системы, получателя, артефакт и решение человека.
-4. В задаче Г откройте «Напоминания». Зафиксируйте адресата, условие «Когда напомнить», дату и время, тип напоминания и при необходимости повторение. Сохраните только безопасное напоминание. Не запускайте внешние сообщения, массовое создание задач и изменение чужих ролей.
-5. Если сохранение создаёт лишнее уведомление или недоступно, не сохраняйте форму. Приложите настоящий экран настройки и укажите ручной маршрут: комментарий с упоминанием следующей роли и запись решения в задаче или документе.
-6. После реальной проверки сохраните замечание по P3: условие, наблюдаемый результат, ожидаемый результат и следующее действие. Если проверки не было, сохраните только шаблон сценария и прямо укажите отсутствие фактического дефекта.
-7. Опишите контрольную точку: как координатор узнаёт, что задача не передана на проверку, замечание осталось без ответа или срок задержан.
+Источник требований: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/6/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/6/)
 
-Наличие робота не доказывает управление работой. Автоматизация передаёт повторяемое действие, а проверку R3/P3, изменение срока и приёмку решает человек.
+Задача В: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/16/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/16/)
 
-## Что сдать
+Задача Г: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/)
 
-Заполните десять ссылок в [report.md](report.md). Загрузите восемь PNG в `screenshots/`:
+Бриф: ССЫЛКА_БРИФ_УРОК6
 
-| Файл | Что должно быть видно |
-| --- | --- |
-| `01-task-g-context.png` | Существующая задача Г и связь с проектом |
-| `02-route-roles.png` | Маршрут переходов и роли, либо документ с этапом Г и ручным заменителем Канбана |
-| `03-automation-section.png` | Открытый пункт «Напоминания» в задаче Г |
-| `04-transfer-rule.png` | Форма напоминания с адресатом и полем «Когда напомнить» |
-| `05-return-rule.png` | Сохранённое напоминание либо комментарий в задаче Г с упоминанием исполнителя и следующим действием |
-| `06-control-point.png` | Гант, календарь или карточка Г с сигналом контроля и ручной записью решения |
-| `07-comment-or-scenario.png` | Сохранённое замечание по P3 либо честно отмеченный сценарий без дефекта |
-| `08-traceability.png` | Путь R3 → P3 → В → бриф → Г → замечание или решение |
+Настройка напоминания или ручной контроль: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/) (пункт «Напоминания» в задаче Г)
 
-Длинный материал можно показать несколькими кадрами. Обязательное имя используйте для первого; дополнительные называйте, например, `04-transfer-rule-2.png`, и добавляйте ссылки на них в отчёт.
+Замечание или сценарий: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/) (сообщение в чате задачи Г)
 
-В Actions проверяйте задание `lesson_07`.
+Контрольная точка: ССЫЛКА_МАРШРУТ_УРОК7
+
+Решение или передача на доработку: ССЫЛКА_МАРШРУТ_УРОК7
+
+## Что где лежит
+
+| Запись | Название и назначение |
+|--------|-----------------------|
+| Задача Г | «Выполнить сквозную проверку резервирования»: напоминание, замечание и контрольная точка в чате |
+| Бриф | Документ «Бриф проверки резервирования — подготовка данных» из практики 6 |
+| Маршрут | Документ «Маршрут проверки резервирования»: роли, переходы, три правила, контрольная точка, трассировка |
+
+## Итог маршрута
+
+- Передача на проверку: исполнитель передаёт Г на проверку, проверяющий получает уведомление (ручной шаг: комментарий с упоминанием), сверяет материал с P3.
+- Возврат на доработку: замечание по P3 сохранено в чате задачи Г, следующее действие у исполнителя.
+- Контрольная точка: задача Г остаётся в работе без материала проверки; координатор проверяет ссылку на результат и P3.
+- Решение человека: проверка R3 и P3, срок и приёмка остаются за человеком, роботу не переданы.
+- Проверенный путь: `R3 → P3 → В → бриф → Г → замечание или решение`
+
+Фактическая проверка работающего магазина не выполнялась, фактический дефект не зафиксирован. Задача Г не завершалась.
+
+## Скриншоты
+
+- [Контекст задачи Г](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/01-task-g-context.png)
+- [Маршрут и роли](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/02-route-roles.png)
+- [Автоматизация или ограничение](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/03-automation-section.png)
+- [Передача на проверку](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/04-transfer-rule.png)
+- [Возврат с замечанием](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/05-return-rule.png)
+- [Контрольная точка](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/06-control-point.png)
+- [Замечание или сценарий](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/07-comment-or-scenario.png)
+- [Трассировка](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/08-traceability.png)
+
+## Галерея
+
+### 1. Контекст задачи Г
+
+[![Контекст задачи Г](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/01-task-g-context.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/01-task-g-context.png)
+
+Что на кадре: существующая задача Г и её связь с проектом.
+
+### 2. Маршрут и роли
+
+[![Маршрут и роли](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/02-route-roles.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/02-route-roles.png)
+
+Что на кадре: маршрут переходов и роли в документе «Маршрут проверки резервирования».
+
+### 3. Раздел «Напоминания»
+
+[![Автоматизация или ограничение](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/03-automation-section.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/03-automation-section.png)
+
+Что на кадре: открытый пункт «Напоминания» в задаче Г.
+
+### 4. Форма напоминания
+
+[![Передача на проверку](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/04-transfer-rule.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/04-transfer-rule.png)
+
+Что на кадре: адресат и поле «Когда напомнить», форма не сохранялась повторно.
+
+### 5. Возврат с замечанием
+
+[![Возврат с замечанием](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/05-return-rule.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/05-return-rule.png)
+
+Что на кадре: сохранённое напоминание и комментарий в задаче Г со следующим действием.
+
+### 6. Контрольная точка
+
+[![Контрольная точка](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/06-control-point.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/06-control-point.png)
+
+Что на кадре: сигнал контроля в задаче Г и ручная запись решения.
+
+### 7. Замечание по P3
+
+[![Замечание или сценарий](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/07-comment-or-scenario.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/07-comment-or-scenario.png)
+
+Что на кадре: шаблон проверочного сценария, фактический дефект не зафиксирован.
+
+### 8. Трассировка
+
+[![Трассировка](https://github.com/yotoros/pr0ject-management/raw/main/lesson_07/screenshots/08-traceability.png)](https://github.com/yotoros/pr0ject-management/blob/main/lesson_07/screenshots/08-traceability.png)
+
+Что на кадре: путь R3 → P3 → В → бриф → Г → замечание или решение.
