@@ -6,7 +6,7 @@
 
 Проект: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/)
 
-CRM-клиент: ССЫЛКА_КОМПАНИЯ
+CRM-клиент: (https://b24-ri9m2f.bitrix24.ru/crm/company/details/2/)
 
 CRM-запрос: [https://b24-ri9m2f.bitrix24.ru/crm/deal/details/2/](https://b24-ri9m2f.bitrix24.ru/crm/deal/details/2/)
 
@@ -16,7 +16,7 @@ CRM-запрос: [https://b24-ri9m2f.bitrix24.ru/crm/deal/details/2/](https://b
 
 Задача запуска: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/20/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/20/)
 
-Бриф запуска: ССЫЛКА_БРИФ_УРОК5
+Бриф запуска: (https://b24-ri9m2f.bitrix24.ru/doc/baMrVFeFptBw7KxmW5fd/edit)
 
 ## Что где лежит
 

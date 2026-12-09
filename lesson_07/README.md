@@ -12,15 +12,15 @@
 
 Задача Г: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/)
 
-Бриф: ССЫЛКА_БРИФ_УРОК6
+Бриф: (https://b24-ri9m2f.bitrix24.ru/doc/NvT2R12HBbAHOPyimJ5p/edit)
 
 Настройка напоминания или ручной контроль: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/) (пункт «Напоминания» в задаче Г)
 
 Замечание или сценарий: [https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/](https://b24-ri9m2f.bitrix24.ru/workgroups/group/2/tasks/task/view/18/) (сообщение в чате задачи Г)
 
-Контрольная точка: ССЫЛКА_МАРШРУТ_УРОК7
+Контрольная точка: (https://b24-ri9m2f.bitrix24.ru/doc/NvT2R12HBbAHOPyimJ5p/edit)
 
-Решение или передача на доработку: ССЫЛКА_МАРШРУТ_УРОК7
+Решение или передача на доработку: (https://b24-ri9m2f.bitrix24.ru/doc/1u3uNIQzSbb1yTAruX1D/edit)
 
 ## Что где лежит
 
